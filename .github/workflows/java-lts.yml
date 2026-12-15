@@ -25,4 +25,4 @@ jobs:
           java -version
           java -ea PortGuard.java
       - name: Write job summary
-        run: echo "JDK ${{ matrix.java-version }} - Passed >> "$GITHUB_STEP_SUMMARY"
+        run: echo "JDK ${{ matrix.java-version }} - Passed" >> "$GITHUB_STEP_SUMMARY"
