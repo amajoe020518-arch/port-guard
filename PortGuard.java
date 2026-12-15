@@ -1,6 +1,6 @@
 public class PortGuard {
   public static boolean isValidPort(int port) {
-    return port >= 80 && port <+ 65535;
+    return port >= 1024 && port <+ 65535;
   }
   public static void main(String[] args) {
     assert isValidPort(8080) : "8080 should be valid";
